@@ -1,0 +1,76 @@
+{
+  "audio": {
+    "coin": {
+      "path": "assets/audio/coin.mp3",
+      "type": "effect"
+    },
+    "open": {
+      "path": "assets/audio/open.mp3",
+      "type": "effect"
+    },
+    "firework": {
+      "path": "assets/audio/firework.mp3",
+      "type": "effect"
+    },
+    "day2": {
+      "path": "assets/audio/day2.mp3",
+      "type": "bgm"
+    },
+    "steps": {
+      "path": "assets/audio/steps.mp3",
+      "type": "effect"
+    },
+    "ride": {
+      "path": "assets/audio/ride.mp3",
+      "type": "effect"
+    },
+    "day4": {
+      "path": "assets/audio/day4.mp3",
+      "type": "bgm"
+    },
+    "build": {
+      "path": "assets/audio/build.mp3",
+      "type": "effect"
+    },
+    "day3": {
+      "path": "assets/audio/day3.mp3",
+      "type": "bgm"
+    },
+    "ending": {
+      "path": "assets/audio/ending.mp3",
+      "type": "bgm"
+    },
+    "rain": {
+      "path": "assets/audio/rain.mp3",
+      "type": "effect"
+    },
+    "study": {
+      "path": "assets/audio/study.mp3",
+      "type": "bgm"
+    },
+    "title": {
+      "path": "assets/audio/title.mp3",
+      "type": "bgm"
+    },
+    "day5": {
+      "path": "assets/audio/day5.mp3",
+      "type": "bgm"
+    },
+    "day1": {
+      "path": "assets/audio/day1.mp3",
+      "type": "bgm"
+    },
+    "hatch": {
+      "path": "assets/audio/hatch.mp3",
+      "type": "effect"
+    },
+    "crowd": {
+      "path": "assets/audio/crowd.mp3",
+      "type": "effect"
+    },
+    "cheer": {
+      "path": "assets/audio/cheer.mp3",
+      "type": "effect"
+    }
+  }
+}
